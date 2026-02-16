@@ -18,10 +18,7 @@ const ArchivoNarrow = Archivo_Narrow({
 
 export const metadata: Metadata = {
   title: "Salud Animal | Clínica Veterinaria",
-  description: "Clínica veterinaria especializada en el cuidado integral de mascotas.",
-  icons: {
-    icon: "/favicon.png",
-  },
+  description: "Clínica veterinaria especializada en el cuidado integral de mascotas."
 };
 
 export default function RootLayout({
