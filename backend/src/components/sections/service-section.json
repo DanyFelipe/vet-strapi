@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_sections_service_sections",
+  "info": {
+    "displayName": "Service Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "string"
+    },
+    "cards": {
+      "type": "component",
+      "component": "sections.service-section-cards",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+dist/
+build/
+.cache/
+coverage/
+
+# Strapi
+backend/.cache
+backend/build
+backend/node_modules
+
+# Frontend
+frontend/node_modules
+frontend/dist

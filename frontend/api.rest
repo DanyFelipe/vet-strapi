@@ -1,0 +1,2 @@
+GET http://localhost:1337/api/users/me?populate=pets.photo
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NSwiaWF0IjoxNzcwMTY2NTAzLCJleHAiOjE3NzI3NTg1MDN9.pvUP9JymMy-tC5xV-FxnH1sB6hE69SdWOM_ZE8i6QwY
